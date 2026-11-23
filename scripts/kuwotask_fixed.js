@@ -774,12 +774,13 @@ async function loterry_free(ID) {
     await $.http.get({ url: `https://integralapi.kuwo.cn/api/v1/online/sign/loterry/getLucky?loginUid=${uid}&loginSid=${sid}&type=free`, headers: kw_headers }).then(resp => {
         try {
             const o = JSON.parse(resp.body);
+            $.log(`    > [DBG]免费抽奖返回: code=${o.code} msg=${o.msg || ''} data=${JSON.stringify(o.data||{}).substring(0,150)}`);
             if (o.code === 200) {
                 success = true;
                 $.log(`    > 免费抽奖: ${o.data.loterryname || 'OK'}`);
             }
         } catch (e) {
-            $.log(`    > 免费抽奖解析失败: ${e.message}`);
+            $.log(`    > 免费抽奖解析失败: ${e.message} body=${String(resp.body).substring(0,200)}`);
         }
     }).catch(err => {
         $.log(`    > 免费抽奖请求失败: ${err.message}`);
@@ -792,12 +793,13 @@ async function loterry_video(ID) {
     await $.http.get({ url: `https://integralapi.kuwo.cn/api/v1/online/sign/loterry/getLucky?loginUid=${uid}&loginSid=${sid}&type=video`, headers: kw_headers }).then(resp => {
         try {
             const o = JSON.parse(resp.body);
+            $.log(`    > [DBG]视频抽奖返回: code=${o.code} msg=${o.msg || ''} data=${JSON.stringify(o.data||{}).substring(0,150)}`);
             if (o.code === 200) {
                 success = true;
                 $.log(`    > 视频抽奖: ${o.data.loterryname || 'OK'}`);
             }
         } catch (e) {
-            $.log(`    > 视频抽奖解析失败: ${e.message}`);
+            $.log(`    > 视频抽奖解析失败: ${e.message} body=${String(resp.body).substring(0,200)}`);
         }
     }).catch(err => {
         $.log(`    > 视频抽奖请求失败: ${err.message}`);
@@ -894,12 +896,13 @@ async function Convert(ID) {
     await $.http.get({ url: `https://integralapi.kuwo.cn/api/v1/online/sign/getExchangeAward?loginUid=${uid}&loginSid=${sid}&quotaId=13&exchangeType=vip`, headers: kw_headers }).then(resp => {
         try {
             const o = JSON.parse(resp.body);
+            $.log(`    > [DBG]兑换返回: code=${o.code} msg=${o.msg || ''} data=${JSON.stringify(o.data||{}).substring(0,150)}`);
             if (o.code === 200) {
                 success = true;
                 $.log(`    > 兑换: ${o.data.description}`);
             }
         } catch (e) {
-            $.log(`    > 兑换解析失败: ${e.message}`);
+            $.log(`    > 兑换解析失败: ${e.message} body=${String(resp.body).substring(0,200)}`);
         }
     }).catch(err => {
         $.log(`    > 兑换请求失败: ${err.message}`);
