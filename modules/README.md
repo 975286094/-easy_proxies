@@ -16,6 +16,7 @@ raw 前缀：`https://raw.githubusercontent.com/975286094/-easy_proxies/main/`
 | `bdyy_SelfHosted.sgmodule` | 同上 | 本仓库 `scripts/bdyy.js` | **自托管**，冻结版本 |
 | `BlockAdvertisers.sgmodule` | 广告平台拦截器（全平台去广告基础规则，198 条） | **无脚本**，纯规则 | 静态，天然不依赖上游 |
 | `KuWoTask_Test.sgmodule` | 同 KuWoTask，cron 改为每分钟 | — | ⚠️ 临时排障用，验证后请删除 |
+| `KuWoTask_Fixed.sgmodule` | 同 KuWoTask，修复版：单请求12秒超时防卡死 | 本仓库 `scripts/kuwotask_fixed.js` | **自托管修复版** |
 | `小浣熊OpenAI反代.sgmodule` | 商汤小浣熊 → OpenAI 兼容 API（真流式）+ 每日签到 | `LinkPass888/Surge`（原作者） | 跟随原作者更新 |
 | `小浣熊OpenAI反代.loon.plugin` | 同上，**Loon 版**（脚本已适配 Loon） | 本仓库 `scripts/raccoon-openai.loon.js` | **自托管适配版** |
 
@@ -23,6 +24,7 @@ raw 前缀：`https://raw.githubusercontent.com/975286094/-easy_proxies/main/`
 
 - [KuWoTask（原版）](surge:///install-module?url=https://raw.githubusercontent.com/975286094/-easy_proxies/main/modules/KuWoTask.sgmodule&name=KuWoTask)
 - [KuWoTask（自主版）](surge:///install-module?url=https://raw.githubusercontent.com/975286094/-easy_proxies/main/modules/KuWoTask_SelfHosted.sgmodule&name=KuWoTask_SelfHosted)
+- [KuWoTask（修复版·防卡死）](surge:///install-module?url=https://raw.githubusercontent.com/975286094/-easy_proxies/main/modules/KuWoTask_Fixed.sgmodule&name=KuWoTask_Fixed)
 - [bdyy 波点音乐（原版）](surge:///install-module?url=https://raw.githubusercontent.com/975286094/-easy_proxies/main/modules/bdyy.sgmodule&name=bdyy)
 - [bdyy 波点音乐（自主版）](surge:///install-module?url=https://raw.githubusercontent.com/975286094/-easy_proxies/main/modules/bdyy_SelfHosted.sgmodule&name=bdyy_SelfHosted)
 - [BlockAdvertisers 广告平台拦截器](surge:///install-module?url=https://raw.githubusercontent.com/975286094/-easy_proxies/main/modules/BlockAdvertisers.sgmodule&name=BlockAdvertisers)
