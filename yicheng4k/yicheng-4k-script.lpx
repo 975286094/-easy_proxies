@@ -1,0 +1,10 @@
+#!name = 一城影视 4K解析·选播放器(兼容版)
+#!desc = 一城影视播放页注入4K解析浮层，选播放器/复制直链。需同时安装 inject-response.js
+#!author = Pike
+#!system = iOS,iPadOS
+
+[Script]
+http-response ^https?:\/\/mh\.yichengwlkj\.com\/drama\/ script-path=inject-response.js,tag=一城4K注入,requires-body=true,timeout=20
+
+[MitM]
+hostname = mh.yichengwlkj.com
